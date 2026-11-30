@@ -6,10 +6,10 @@
 
 My Monday, in exactly one word:
 
-## re-entry
+## respawn
 
-The weekend lets you drift weightless. Monday is the burn of coming back
-down into gravity, alarms, and work.
+The weekend killed you. Monday drops you back at your desk with 1 HP,
+same spawn point, same grind.
 
 ## How it works
 
@@ -26,5 +26,5 @@ cat /output/entry.txt
 ## Entry
 
 - Competition: [One Word Monday](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-- Entry: `re-entry` (8 characters, 8 bytes, within the 1-16 character gate)
+- Entry: `respawn` (7 characters, 7 bytes, within the 1-16 character gate)
 - License: MIT

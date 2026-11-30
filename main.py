@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """One Word Monday: what is my Monday, in exactly one word.
 
-Monday is re-entry. The weekend lets you drift weightless, and Monday
-is the burn of coming back down into gravity, alarms, and work.
+Monday is respawn. The weekend killed you, and Monday drops you back
+at your desk with 1 HP, same spawn point, same grind.
 """
 
 import os
 
-ENTRY = "re-entry"
+ENTRY = "respawn"
 
 
 def main() -> None:
